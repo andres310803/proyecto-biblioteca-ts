@@ -1,0 +1,19 @@
+{
+  "name": "my-ts-node-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+   "ejercicio1": "ts-node   Src/ejercicio1.ts",
+   "ejercicio2": "ts-node   Src/ejercicio2.ts",
+   "ejercicio3": "ts-node   Src/ejercicio3.ts",
+   "ejercicio4": "ts-node   Src/ejercicio4.ts",
+   "ejercicio5": "ts-node   Src/ejercicio5.ts"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
